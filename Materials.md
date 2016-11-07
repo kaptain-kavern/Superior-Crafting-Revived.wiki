@@ -1,7 +1,7 @@
 ##Wood
 - *Wood Logs* are harvested from trees
-- *Wood Planks* are made from *Wood Logs* at the
-- *Kindlings* are made from *Wood Logs* at the
+- *Wood Planks* are made from *Wood Logs* at the Hand-Saw Mill
+- *Kindlings* are made from *Wood Logs* at the Hand-Saw Mill
 - *Charcoal* will be made from *Wood Logs* at the
 
 ##Steel
